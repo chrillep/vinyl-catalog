@@ -1,11 +1,11 @@
 module github.com/thiduzz/vinyl-catalog
 
-go 1.24.0
+go 1.25.0
 
 toolchain go1.27.4
 
 require (
-	github.com/go-sql-driver/mysql v1.10.1
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/joho/godotenv v1.5.1
 )
 
